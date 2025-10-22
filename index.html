@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Mis Tareas del Día</title>
+	<link rel="stylesheet" href="styles.css">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+	<div id="app" class="app">
+		<header class="app__header">
+			<h1 class="app__title">Mis Tareas del Día</h1>
+		</header>
+
+		<main class="app__main">
+			<form id="taskForm" class="task-form" autocomplete="off">
+				<input id="taskInput" class="task-form__input" type="text" placeholder="Nueva tarea..." aria-label="Nueva tarea">
+				<button id="addTaskBtn" class="task-form__button" type="submit">Agregar</button>
+			</form>
+
+			<section class="toolbar">
+				<div id="taskCounter" class="counter" aria-live="polite">0 tareas</div>
+				<button id="clearCompleted" class="button button--ghost" type="button">Limpiar Completadas</button>
+			</section>
+
+			<ul id="taskList" class="task-list" aria-label="Lista de tareas"></ul>
+		</main>
+
+		<footer class="app__footer">
+			<small>Guardado automáticamente en localStorage</small>
+		</footer>
+	</div>
+
+	<script src="script.js"></script>
+</body>
+</html>
+
